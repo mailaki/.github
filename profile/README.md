@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="mailaki-mark.svg" width="72" height="72" alt="Mailaki">
+  <img src="mailaki-icon.svg" width="72" height="72" alt="Mailaki">
 </p>
 
 <h1 align="center">Mailaki</h1>
